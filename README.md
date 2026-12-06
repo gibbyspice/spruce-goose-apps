@@ -8,9 +8,9 @@ This repository is the one public home for every app's **App Store public docume
 
 | App | Folder | Code repository |
 |---|---|---|
-| ChessRealm: ELO Trainer | `chessrealm-elo-trainer/` | gibbyspice/chessrealm-trainer |
-| ChessRealm: Openings | `chessrealm-openings/` | gibbyspice/chessrealm-openings |
-| ChessRealm: Game Study | `chessrealm-game-study/` | gibbyspice/rork-chessrealm--game-study |
+| Chess Court: ELO Trainer (ChessRealm until 2026-12-05) | `chessrealm-elo-trainer/` | gibbyspice/chessrealm-trainer |
+| Chess Court: Openings (ChessRealm until 2026-12-05) | `chessrealm-openings/` | gibbyspice/chessrealm-openings |
+| Chess Court: Game Study (ChessRealm until 2026-12-05) | `chessrealm-game-study/` | gibbyspice/rork-chessrealm--game-study |
 | Next Play Baseball | `next-play-baseball/` | gibbyspice/rork-next-play-baseball |
 
 ## Rules
@@ -18,5 +18,5 @@ This repository is the one public home for every app's **App Store public docume
 - Each app gets a folder with `index.html` (support), `privacy.html` and `terms.html`, and a link in the root `index.html`.
 - Write each page from what the app really does (check its code), not from another app's page.
 - When an app changes what data it handles, update its privacy page and the effective date in the same change.
-- Never rename this repository or a folder: App Store Connect listings and shipped apps link to these URLs, and GitHub Pages does not redirect after a rename.
+- Never rename this repository or a folder (the Chess Court apps keep their `chessrealm-*` folders for this reason): App Store Connect listings and shipped apps link to these URLs, and GitHub Pages does not redirect after a rename.
 - Merging to `main` publishes.
