@@ -12,6 +12,7 @@ This repository is the one public home for every app's **App Store public docume
 | Chess Court: Openings (ChessRealm until 2026-12-05) | `chessrealm-openings/` | gibbyspice/chessrealm-openings |
 | Chess Court: Game Study (ChessRealm until 2026-12-05) | `chessrealm-game-study/` | gibbyspice/rork-chessrealm--game-study |
 | Next Play Baseball | `next-play-baseball/` | gibbyspice/rork-next-play-baseball |
+| Next Play Football: Xs & Os | `next-play-football/` | gibbyspice/next-play-football |
 
 ## Rules
 
