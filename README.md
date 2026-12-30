@@ -13,6 +13,7 @@ This repository is the one public home for every app's **App Store public docume
 | Chess Court: Game Study (ChessRealm until 2026-12-05) | `chessrealm-game-study/` | gibbyspice/rork-chessrealm--game-study |
 | Next Play Baseball | `next-play-baseball/` | gibbyspice/rork-next-play-baseball |
 | Lost Coordinates: Mars (Lost on Mars until 2026-12-25) | `lost-coordinates-mars/` | gibbyspice/marsguesser |
+| Lost Coordinates: Moon (Lost on the Moon until 2026-12-29) | `lost-coordinates-moon/` | local repo lost-on-the-moon (not on GitHub yet) |
 
 ## Rules
 
